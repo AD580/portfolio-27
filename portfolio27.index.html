@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+<style>
+    body {
+        margin: 0;
+    }
+     .drop shadow { fill:rgb(195, 195, 195); stroke:none; stroke-width: 0mm;
+        }
+        .st1{ fill: #efc189; stroke: #c26363; stroke-width: 0mm; stroke-linejoin: round;
+        }
+        .st2{ fill: url(#light) }
+
+.button {
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+    .svg-btn .btn-text {
+      fill: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      user-select: none;
+      transition: transform 0.2s ease, fill 0.25s ease; }
+
+.button1 {background-color: #04AA6D;} /* Green */
+.button2 {background-color: #008CBA;} /* Blue */
+
+</style>
+
+  <defs>
+
+  </defs>
+
+    </head>
+    <body>
+    
+        <svg viewBox="0 0 1440 6000" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2000" fill="white" />
+  <!-- <image height="200" width="300" href="onthedgeposter.jpg" /> -->
+<rect width="1440" height="200" x="165" />
+  <image height="100" width="300" x="-70" y="50" href="AD 2026 copy - Copy.png "  />
+<text x="300" y="140" font-size="100" fill="white" font-family="avenir" font-weight="bold" letter-spacing="5" >
+ PORTFOLIO
+</text>
+<text x="1000" y="95" font-size="32" fill="white" font-family="avenir" font-weight="light" letter-spacing="5" >
+    <tspan x="1000" dy="0">ANDREW</tspan>
+    <tspan x="1000" dy="1.2em">DODARO</tspan>
+</text>
+
+
+<g transform="translate(0 500)" >
+background for typebook <rect width="2000" height="650" x="0" y="975" fill="grey" />
+ <image height="300" width="300" x="100" y="2000" href="ontheedgeposter.jpg" />
+<rect width="990" height="600" x="90" y="1010" opacity="50%" />
+
+ typebook <image id="pic" data-i="0" height="600" width="1000" x="100" y="1000" href="Dodaro_Andrew_Assignment3n.jpg"  />
+
+
+<rect width="1200" height="100" x="0" y="750" color="blue" />
+</g>
+
+
+<g transform="translate(0 100)">
+<foreignObject x="190" y="400" width="500" height="400">
+<div xmlns="http://w3.og" lang="en" style="height: 100%; column-count: 1; column-gap: 30px; column-fill: auto;
+font-family: avenir; font-size: 15px; color:black; 
+line height: 1.4; text-align: justify; 
+text-align-last: left; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word;">
+Letterforms that honor and elucidate what humans see and say deserved to be honored in their turn. Well-chosen words deserve well-chosen letters; these in their turn deserve to be set with affection, intelligence, knowledge and skill. The original purpose of type was simply copying. Dozens, then hundreds, then thousands of copies were printed in less time than a scribe would need to finish one. These excuse for setting texts in type has disappeared. In the age of photo-lithography, digital scanning and offset printing, it is as easy to print from handwritten copy as from text that is typographically composed. Yet the typographer’s task is little changed. It is still to give the illusion of superhuman speed and stamina-and of superhuman patience and precision-to the writing hand. 
+Typography is just that: idealized writing. In a badly designed book, the letters mill and stand like starving horses in a field. In a book designed by rote, they sit like stale bread and mutton on the page. In a well-made book, where designer, compositor and printer have all done their jobs, no matter how man thousands of lines and pages, the letters are alive. They dance in their seats. Sometimes they rise and dance in the margins and aisles.     
+</div>
+</foreignObject>
+
+<text x="190" y="350" font-size="50" font-family="avenir" font-weight="bold" >
+    Artist Statment
+</text>
+</g>
+
+ <g class="button" onclick="
+    const imgs = ['Dodaro_Andrew_Assignment3n.jpg', 'Dodaro_Andrew_Assignment32.jpg', 'Dodaro_Andrew_Assignment33.jpg', 'Dodaro_Andrew_Assignment34.jpg', 'Dodaro_Andrew_Assignment35.jpg' , 'Dodaro_Andrew_Assignment36.jpg', 'Dodaro_Andrew_Assignment37.jpg', 'Dodaro_Andrew_Assignment38.jpg', 'Dodaro_Andrew_Assignment39.jpg' , 'Dodaro_Andrew_Assignment310.jpg', 'Dodaro_Andrew_Assignment311.jpg', 'Dodaro_Andrew_Assignment312.jpg', 'Dodaro_Andrew_Assignment313.jpg' , 'Dodaro_Andrew_Assignment314.jpg', 'Dodaro_Andrew_Assignment315.jpg', 'Dodaro_Andrew_Assignment316.jpg' ];
+    const pic = document.getElementById('pic');
+    const next = (+pic.dataset.i + 1) % imgs.length;
+    pic.dataset.i = next;
+    pic.setAttribute('href', imgs[next]);
+  ">
+    <rect x="1165" y="1540" width="200" height="60" rx="20" />
+    <text x="1265" y="1570" text-anchor="middle" dominant-baseline="central" fill="white" font-family="avenir" font-size="24" >Next</text>
+  </g>
+
+
+
+
+</svg>
+
+
+
+    </body>
+</html>
